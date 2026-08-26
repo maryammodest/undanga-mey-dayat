@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4efe6">
+  <title>Mey &amp; Dayat — Wedding Invitation</title>
+  <!-- Open Graph / WhatsApp Preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Wedding of Mey &amp; Dayat — 09.09.2026">
+<meta property="og:description" content="Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di hari bahagia pernikahan kami.">
+<meta property="og:image" content="https://undangan-mey-dayat.web.app/assets/couple-1.jpeg">
+<meta property="og:url" content="https://undangan-mey-dayat.web.app">
+  
+  <!-- Preconnect & Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Opening / Cover Section -->
+  <div class="opening" id="opening">
+    <div class="opening-card">
+      <p class="eyebrow">THE WEDDING OF</p>
+      <h1>Mey <i>&amp;</i> Dayat</h1>
+      <p class="date-line">09 · 09 · 2026</p>
+      <div class="guest-box">
+        Kepada Yth.<br>
+        <strong id="guestName">Tamu Undangan</strong>
+      </div>
+      <button class="open-btn" id="openInvitation">Buka Undangan <span>→</span></button>
+    </div>
+  </div>
+
+  <!-- Audio Player -->
+  <audio id="music" loop preload="none">
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Main Content -->
+  <main id="main" class="hidden">
+    
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-photo" aria-hidden="true"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-decoration">❧</div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">WE ARE GETTING MARRIED</p>
+        <h1>Mey <i>&amp;</i> Dayat</h1>
+        <p class="hero-date">09 September 2026</p>
+      </div>
+    </section>
+
+   <section class="story section">
+  <div class="container">
+    <p class="eyebrow">BISMILLAHIRRAHMANIRRAHIM</p>
+    
+    <blockquote class="quran-quote">
+      “Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.”
+    </blockquote>
+    <span class="quran-surah">QS. Ar-Rum: 21</span>
+
+    <p class="invitation-text">
+      Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir di hari bahagia pernikahan kami.
+    </p>
+  </div>
+</section>
+    <!-- Couple Profile Section -->
+    <section class="couple section">
+  <div class="container">
+    <p class="eyebrow reveal">Two Souls, One Story</p>
+    <h2 class="reveal">The Couple</h2>
+    <div class="couple-layout">
+      
+      <!-- Profil Mey -->
+      <div class="person reveal">
+        <div class="portrait p-mey">
+          <img src="assets/mey.jpeg" alt="Mey" loading="lazy" decoding="async">
+        </div>
+        <h3>Meylina Triyani Putri/Mey</h3>
+        <p class="couple-parents">
+          Putri Ketiga dari<br>
+          <strong>Almarhum Bapak Tarmudi</strong> &amp; <strong>Ibu Darsi</strong>
+        </p>
+      </div>
+
+      <div class="big-amp reveal">&amp;</div>
+
+      <!-- Profil Dayat -->
+      <div class="person reveal">
+        <div class="portrait p-dayat">
+          <img src="assets/dayat.jpeg" alt="Dayat" loading="lazy" decoding="async">
+        </div>
+        <h3>M. Hidayat Saputra/Dayat</h3>
+        <p class="couple-parents">
+          Putra Pertama dari<br>
+          <strong>Bapak Taufik</strong> &amp; <strong>Ibu Hermawati.B</strong>
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- Countdown Section -->
+    <section class="count-section section">
+      <div class="container reveal">
+        <div class="date-flower">❧</div>
+        <p class="eyebrow">Save The Date</p>
+        <h2>09.09.2026</h2>
+        <p class="body-copy">Satu hari, satu janji, satu cinta untuk selamanya.</p>
+        <div class="countdown">
+          <div><b id="days">00</b><small>Hari</small></div>
+          <span>:</span>
+          <div><b id="hours">00</b><small>Jam</small></div>
+          <span>:</span>
+          <div><b id="minutes">00</b><small>Menit</small></div>
+          <span>:</span>
+          <div><b id="seconds">00</b><small>Detik</small></div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="event section" id="event">
+  <div class="container">
+    <p class="eyebrow">OUR SPECIAL DAY</p>
+    <h2>Akad &amp; Resepsi</h2>
+
+    <div class="event-wrapper">
+      <!-- Card 1: Akad Nikah -->
+      <div class="event-card">
+        <div class="event-number">01</div>
+        <h3>Akad Nikah</h3>
+        <p class="event-time">09.00 WIB</p>
+        <p class="event-date">Rabu, 09 September 2026</p>
+        <div class="event-location">
+          <span>Lokasi Akad:</span>
+          <strong>Masjid Miftahussalam</strong>
+<small style="display:block; color:#777; font-weight:normal; font-size:0.8rem; margin-top:2px;">Jl. Setia Kawan Ujung, Jakarta Pusat</small>
+        </div>
+<a href="https://maps.google.com/?q=Masjid+Miftahussalam+Jalan+Setia+Kawan+Ujung" target="_blank" class="map-btn">LIHAT LOKASI ↗</a>
+      </div>
+
+      <!-- Card 2: Resepsi -->
+      <div class="event-card">
+        <div class="event-number">02</div>
+        <h3>Resepsi</h3>
+        <p class="event-time">11.00 WIB — Selesai</p>
+        <p class="event-date">Rabu, 09 September 2026</p>
+        <div class="event-location">
+          <span>Lokasi Resepsi:</span>
+     <strong>Masjid Miftahussalam</strong>
+<small style="display:block; color:#777; font-weight:normal; font-size:0.8rem; margin-top:2px;">Jl. Setia Kawan Ujung, Jakarta Pusat</small>
+        </div>
+        <a href="https://maps.google.com/?q=Masjid+Miftahussalam+Jalan+Setia+Kawan+Ujung" target="_blank" class="map-btn">LIHAT LOKASI ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section">
+      <div class="container">
+        <p class="eyebrow reveal">Our Moments</p>
+        <h2 class="reveal">Captured With Love</h2>
+        <div class="masonry">
+          <div class="photo photo-b reveal">
+            <img src="assets/couple-1.jpeg" alt="Mey &amp; Dayat" loading="lazy" decoding="async">
+            <span>01 · Mey &amp; Dayat</span>
+          </div>
+          <div class="photo photo-d reveal">
+            <img src="assets/couple-2.jpeg" alt="Mey &amp; Dayat" loading="lazy" decoding="async">
+            <span>02 · Mey &amp; Dayat</span>
+          </div>
+          <div class="photo photo-e reveal">
+            <img src="assets/couple-3.jpeg" alt="Mey &amp; Dayat" loading="lazy" decoding="async">
+            <span>03 · Mey &amp; Dayat</span>
+          </div>
+          <div class="photo photo-f reveal">
+            <img src="assets/couple-4.jpeg" alt="Mey &amp; Dayat" loading="lazy" decoding="async">
+            <span>04 · Mey &amp; Dayat</span>
+          </div>
+        </div>
+       <p class="hint"><i>“Merajut cerita, melangkah bersama.”</i></p>
+      </div>
+    </section>
+
+    <!-- Gift Section -->
+    <section class="gift section">
+      <div class="container reveal">
+        <div class="line-flower">✦</div>
+        <p class="eyebrow">A Little Gift</p>
+        <h2>Wedding Gift</h2>
+        <p class="body-copy">Doa restu Anda merupakan hadiah terindah bagi kami. Bagi yang ingin memberikan tanda kasih, dapat melalui:</p>
+        <div class="bank-card">
+          <p class="bank-name">DANA</p>
+          <strong id="account">085711234195</strong>
+          <p>a.n. Meylina Triyani Putri</p>
+          <button class="copy" id="copy">SALIN NOMOR DANA</button>
+          <small id="copied"></small>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP Section -->
+    <section class="rsvp section">
+      <div class="container reveal">
+        <p class="eyebrow">RSVP &amp; Wishes</p>
+        <h2>Doa Untuk Kami</h2>
+        <form id="form" autocomplete="off">
+          <input id="name" required placeholder="Nama Anda" type="text">
+          <select id="status" required>
+            <option value="">Konfirmasi Kehadiran</option>
+            <option value="Hadir">Hadir</option>
+            <option value="Tidak Hadir">Belum dapat hadir</option>
+          </select>
+          <textarea id="message" required placeholder="Tulis ucapan dan doa..." rows="4"></textarea>
+          <button class="open-btn dark" type="submit">Kirim Ucapan <span>→</span></button>
+        </form>
+        <div id="wishes"></div>
+      </div>
+    </section>
+
+    <!-- Closing Section -->
+    <section class="closing section">
+      <div class="container reveal">
+        <div class="closing-mark">❧</div>
+        <p class="eyebrow">With Love</p>
+        <h2>Mey <i>&amp;</i> Dayat</h2>
+        <p>Terima kasih telah menjadi bagian dari cerita cinta kami.</p>
+        <strong>09 · 09 · 2026</strong>
+      </div>
+    </section>
+
+  </main>
+
+
+  <script src="script.js"></script>
+  <!-- Tag Scripts -->
+  <script>
+    // --- SCROLL ANIMATION FOR GALLERY ---
+    
+    document.addEventListener("DOMContentLoaded", function() {
+      // Ambil semua elemen foto di dalam grid galeri
+      const galleryPhotos = document.querySelectorAll('.gallery-grid .photo');
+
+      // Opsi untuk mendeteksi kapan elemen masuk layar
+      const options = {
+        root: null, // pake viewport (layar hp)
+        threshold: 0.2, // Mulai animasi pas 20% foto masuk layar
+        rootMargin: "0px"
+      };
+
+      // Fungsi yang dijalankan pas elemen masuk/keluar layar
+      const observer = new IntersectionObserver(function(entries, observer) {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            // Pas masuk layar, tambahin kelas 'show' biar CSS animasi jalan
+            entry.target.classList.add('show');
+            // Udah muncul sekali, gak usah dideteksi lagi biar gak animasi terus-menerus
+            observer.unobserve(entry.target);
+          }
+        });
+      }, options);
+
+      // Mulai deteksi setiap foto
+      galleryPhotos.forEach(photo => {
+        observer.observe(photo);
+      });
+    });
+  </script>
+<script>
+  // Mengatur waktu tujuan: 9 September 2026 pukul 09:00:00 WIB
+  const weddingDate = new Date("September 9, 2026 09:00:00").getTime();
+
+  function runCountdown() {
+    const currentTime = new Date().getTime();
+    const timeRemaining = weddingDate - currentTime;
+
+    if (timeRemaining > 0) {
+      const daysLeft = Math.floor(timeRemaining / (1000 * 60 * 60 * 24));
+      const hoursLeft = Math.floor((timeRemaining % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutesLeft = Math.floor((timeRemaining % (1000 * 60 * 60)) / (1000 * 60));
+      const secondsLeft = Math.floor((timeRemaining % (1000 * 60)) / 1000);
+
+      document.getElementById("days").innerText = String(daysLeft).padStart(2, '0');
+      document.getElementById("hours").innerText = String(hoursLeft).padStart(2, '0');
+      document.getElementById("minutes").innerText = String(minutesLeft).padStart(2, '0');
+      document.getElementById("seconds").innerText = String(secondsLeft).padStart(2, '0');
+    } else {
+      document.getElementById("days").innerText = "00";
+      document.getElementById("hours").innerText = "00";
+      document.getElementById("minutes").innerText = "00";
+      document.getElementById("seconds").innerText = "00";
+    }
+  }
+
+  runCountdown();
+  setInterval(runCountdown, 1000);
+</script>
+
+<script>
+  const rsvpForm = document.querySelector('form');
+
+  if (rsvpForm) {
+    rsvpForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      // 1. Ambil data yang diketik tamu
+      const inputs = rsvpForm.querySelectorAll('input, select, textarea');
+      const nama = inputs[0]?.value || 'Tamu Undangan';
+      const kehadiran = inputs[1]?.value || '';
+      const ucapan = inputs[2]?.value || '';
+
+      if (!ucapan.trim()) return;
+
+      // 2. Buat wadah daftar ucapan jika belum ada
+      let wishesList = document.getElementById('wishes-list');
+      if (!wishesList) {
+        wishesList = document.createElement('div');
+        wishesList.id = 'wishes-list';
+        wishesList.style.marginTop = '20px';
+        wishesList.style.textAlign = 'left';
+        rsvpForm.parentNode.appendChild(wishesList);
+      }
+
+      // 3. Buat tampilan card ucapan baru
+      const card = document.createElement('div');
+      card.style.background = '#ffffff';
+      card.style.padding = '12px 16px';
+      card.style.borderRadius = '10px';
+      card.style.marginBottom = '10px';
+      card.style.boxShadow = '0 2px 8px rgba(0,0,0,0.06)';
+      card.style.border = '1px solid #eee';
+
+      card.innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+          <strong style="color:#222; font-size:14px;">${nama}</strong>
+          <span style="font-size:11px; background:#e8f5e9; color:#2e7d32; padding:2px 8px; border-radius:12px;">${kehadiran}</span>
+        </div>
+        <p style="margin:0; color:#555; font-size:13px; line-height:1.4;">${ucapan}</p>
+      `;
+
+      // 4. Masukkan ucapan ke paling atas list
+      wishesList.prepend(card);
+
+      // 5. Bersihkan form
+      rsvpForm.reset();
+    });
+  }
+</script>
+<!-- Firebase SDK -->
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+  import { getFirestore, collection, addDoc, onSnapshot, query, orderBy } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
+
+  // CONFIG ASLI MILIK KAMU DARI FIREBASE:
+  const firebaseConfig = {
+    apiKey: "AIzaSyAe8-hMuCWka5grBASZ_5uLXndt5BLRd0w",
+    authDomain: "undangan-mey-dayat.firebaseapp.com",
+    projectId: "undangan-mey-dayat",
+    storageBucket: "undangan-mey-dayat.firebasestorage.app",
+    messagingSenderId: "1012778814451",
+    appId: "1:1012778814451:web:83a7b7ae86a5db4b30e086"
+  };
+
+  // Inisialisasi Firebase
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+  const rsvpForm = document.querySelector('form');
+
+  // 1. WADAH DENGAN STYLE SCROLLABLE BISA DIBACA SEMUA TAMU
+  const wishesList = document.createElement('div');
+  wishesList.id = 'wishes-list';
+  wishesList.style.marginTop = '20px';
+  wishesList.style.textAlign = 'left';
+  wishesList.style.maxHeight = '300px';
+  wishesList.style.overflowY = 'auto'; 
+  rsvpForm.parentNode.appendChild(wishesList);
+
+  // 2. TAMPILKAN UCAPAN SECARA REAL-TIME DARI DATABASE
+  const q = query(collection(db, "ucapan"), orderBy("timestamp", "desc"));
+  
+  onSnapshot(q, (snapshot) => {
+    wishesList.innerHTML = '';
+    snapshot.forEach((doc) => {
+      const data = doc.data();
+      
+      const card = document.createElement('div');
+      card.style.background = '#ffffff';
+      card.style.padding = '12px 16px';
+      card.style.borderRadius = '12px';
+      card.style.marginBottom = '10px';
+      card.style.boxShadow = '0 2px 8px rgba(0,0,0,0.05)';
+      card.style.border = '1px solid #f0f0f0';
+
+      const isHadir = data.kehadiran === 'Hadir';
+      const badgeBg = isHadir ? '#e8f5e9' : '#ffebee';
+      const badgeColor = isHadir ? '#2e7d32' : '#c62828';
+
+      card.innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+          <strong style="color:#333; font-size:14px; font-weight:600;">${data.nama}</strong>
+          <span style="font-size:11px; background:${badgeBg}; color:${badgeColor}; padding:2px 10px; border-radius:12px; font-weight:500;">${data.kehadiran}</span>
+        </div>
+        <p style="margin:0; color:#555; font-size:13px; line-height:1.5;">${data.ucapan}</p>
+      `;
+      wishesList.appendChild(card);
+    });
+  });
+
+  // 3. KIRIM UCAPAN BARU KE DATABASE
+  if (rsvpForm) {
+    rsvpForm.addEventListener('submit', async function(e) {
+      e.preventDefault();
+
+      const inputs = rsvpForm.querySelectorAll('input, select, textarea');
+      const nama = inputs[0]?.value.trim() || 'Tamu Undangan';
+      const kehadiran = inputs[1]?.value || 'Hadir';
+      const ucapan = inputs[2]?.value.trim() || '';
+
+      if (!ucapan) return;
+
+      try {
+        await addDoc(collection(db, "ucapan"), {
+          nama: nama,
+          kehadiran: kehadiran,
+          ucapan: ucapan,
+          timestamp: new Date()
+        });
+        rsvpForm.reset();
+      } catch (error) {
+        console.error("Gagal mengirim ucapan: ", error);
+      }
+    });
+  }
+</script>
+</body>
+</html>

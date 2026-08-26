@@ -1,0 +1,694 @@
+:root {
+  --bg-color: #f4efe6;
+  --text-dark: #2c2a29;
+  --accent-gold: #c5a059;
+  --white: #ffffff;
+  --font-serif: 'Cormorant Garamond', serif;
+  --font-sans: 'DM Sans', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-dark);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* --- UTILITIES --- */
+.hidden {
+  display: none !important;
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin-bottom: 8px;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 2.8rem;
+}
+
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.section {
+  padding: 70px 0;
+}
+
+/* --- OPENING COVER --- */
+.opening {
+  position: fixed;
+  inset: 0;
+  background-color: var(--bg-color);
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.8s ease;
+  padding: 20px;
+}
+
+.opening-card {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 40px 25px;
+  border-radius: 16px;
+  border: 1px solid rgba(197, 160, 89, 0.3);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  width: 100%;
+  max-width: 400px;
+}
+
+.guest-box {
+  margin: 20px 0;
+  padding: 12px;
+  background: var(--bg-color);
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.open-btn {
+  background: var(--text-dark);
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.open-btn:hover {
+  background: var(--accent-gold);
+}
+
+/* --- HERO SECTION --- */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--white);
+}
+
+.hero-photo {
+  position: absolute;
+  inset: 0;
+  background-image: url('assets/couple-1.jpeg');
+  background-size: cover;
+  background-position: center 20%;
+  z-index: 1;
+}
+
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.7));
+  z-index: 2;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  padding: 0 20px;
+}
+
+.hero-content .eyebrow {
+  color: #e2c992;
+}
+
+.hero-date {
+  font-size: 1.1rem;
+  margin: 10px 0 25px 0;
+}
+
+.down {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+}
+
+/* --- COUPLE SECTION --- */
+.couple-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.portrait {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 15px auto;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid var(--accent-gold);
+}
+
+.portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.big-amp {
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  color: var(--accent-gold);
+}
+
+/* --- COUNTDOWN --- */
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.countdown > div {
+  background: var(--white);
+  padding: 12px 16px;
+  border-radius: 10px;
+  min-width: 65px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+}
+
+.countdown b {
+  display: block;
+  font-size: 1.4rem;
+  color: var(--accent-gold);
+}
+
+.countdown small {
+  font-size: 0.75rem;
+}
+
+/* --- GALLERY --- */
+.masonry {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.photo {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 200px;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo span {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  font-size: 0.7rem;
+  color: var(--white);
+  background: rgba(0,0,0,0.5);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.hint {
+  font-size: 0.8rem;
+  margin-top: 15px;
+  opacity: 0.7;
+}
+
+/* --- BANK & RSVP --- */
+.bank-card {
+  background: var(--white);
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 20px;
+  border: 1px solid #eaeaea;
+}
+
+.bank-name {
+  font-weight: 500;
+  color: var(--accent-gold);
+}
+
+.copy {
+  margin-top: 12px;
+  background: transparent;
+  border: 1px solid var(--text-dark);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+form input, form select, form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: inherit;
+  background: var(--white);
+}
+
+/* --- FLOATING MUSIC BUTTON --- */
+.music {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: var(--accent-gold);
+  color: var(--white);
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  z-index: 99;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Responsive Tablet/Desktop */
+@media (min-width: 768px) {
+  .couple-layout {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
+}
+/* Atur posisi fokus foto Mey agar lebih ke atas/zoom pas di wajah */
+.p-mey img {
+  object-position: center 75%; /* Menaikkan posisi foto Mey agar wajah lebih pas di tengah */     /* Meng-zoom sedikit foto agar tidak terlalu jauh */
+}
+.p-dayat img {
+  object-position: center 65%; /* Menaikkan posisi foto Dayat agar wajah lebih pas di tengah */     /* Meng-zoom sedikit foto agar tidak terlalu jauh */
+}
+/* 1. Menaikkan posisi fokus Foto Ke-1 (kiri atas) */
+.photo-b img {
+  object-position: center 80%; /* Menggeser gambar ke atas agar subjek terlihat pas */
+  transform: scale(1.15);       /* Sedikit zoom agar fokus ke pasangan */
+}
+
+/* 2. Menghilangkan label teks "01 · Mey & Dayat" di semua galeri */
+.photo span {
+  display: none !important;
+}
+
+/* Styling Section Ayat & Pembuka */
+.quran-quote {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-style: italic;
+  line-height: 1.7;
+  color: var(--text-dark);
+  margin: 20px auto 10px auto;
+  max-width: 500px;
+}
+
+.quran-surah {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  color: var(--accent-gold);
+  margin-bottom: 35px; /* Memberi jarak nafas ke kalimat mengundang */
+  text-transform: uppercase;
+}
+
+.invitation-text {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #555555;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* --- STYLING EVENT CARD (AKAD & RESEPSI) --- */
+.event-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.event-card {
+  background: var(--white);
+  padding: 30px 20px;
+  border-radius: 16px;
+  border: 1px solid rgba(197, 160, 89, 0.25);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
+  text-align: center;
+  position: relative;
+}
+
+.event-number {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  color: var(--accent-gold);
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.event-card h3 {
+  font-size: 1.8rem;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+
+.event-time {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--accent-gold);
+}
+
+.event-date {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.event-location {
+  margin: 15px 0 20px 0;
+  padding-top: 15px;
+  border-top: 1px dashed #eee;
+  font-size: 0.9rem;
+}
+
+.event-location span {
+  display: block;
+  color: #888;
+  font-size: 0.8rem;
+}
+
+.event-location strong {
+  display: block;
+  color: var(--text-dark);
+  margin-top: 2px;
+}
+
+/* Tombol Lokasi Elegan */
+.map-btn {
+  display: inline-block;
+  padding: 10px 22px;
+  background-color: var(--text-dark);
+  color: var(--white);
+  text-decoration: none;
+  font-size: 0.75rem;
+  letter-spacing: 1.5px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.map-btn:hover {
+  background-color: var(--accent-gold);
+  transform: translateY(-2px);
+}
+
+/* Memberi pemisah halus & jarak ideal pada section story */
+.quran-surah {
+  margin-bottom: 25px !important;
+  position: relative;
+  display: inline-block;
+}
+
+/* Garis hiasan emas kecil di bawah tulisan QS. AR-RUM: 21 */
+.quran-surah::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 1px;
+  background-color: var(--accent-gold);
+  margin: 15px auto 0 auto;
+  opacity: 0.6;
+}
+
+/* Merapatkan jarak ruang kosong ke section The Couple */
+.story.section {
+  padding-bottom: 20px !important;
+}
+
+.couple.section, section:has(.eyebrow) {
+  padding-top: 20px !important;
+}
+
+/* Zoom & posisikan foto Mey agar lebih pas (fokus badan/wajah) */
+.p-mey img {
+  object-position: center 35%;
+  transform: scale(1.4);
+}
+
+/* Kerapihan Teks Pasangan */
+.couple-profile {
+  margin-bottom: 25px;
+}
+
+.couple-profile h3 {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  margin: 15px 0 5px 0;
+  color: var(--text-dark);
+}
+
+.couple-parents {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #666;
+}
+
+.couple-parents strong {
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+/* Merapatkan tanda & penghubung antara Mey & Dayat */
+.couple-ampersand {
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  color: var(--accent-gold);
+  margin: 10px 0;
+  line-height: 1;
+}
+
+/* 1. Zoom & posisikan foto Dayat agar seragam dengan Mey */
+.p-dayat img {
+  object-position: center 25%;
+  transform: scale(1.4);
+}
+
+/* 2. Styling teks nama & orang tua agar lebih estetik dan tidak kaku */
+.couple-profile p, 
+.couple-parents {
+  font-family: var(--font-sans, sans-serif);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #666666;
+  margin-top: 6px;
+}
+
+/* Membuat tulisan nama orang tua lebih halus/elegan */
+.couple-parents span,
+.couple-parents strong {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  color: var(--text-dark);
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.couple-parents {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #666666;
+  margin-top: 8px;
+}
+
+.couple-parents strong {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+/* Styling Kartu & Tombol Lokasi */
+.event-card {
+  background: #ffffff;
+  padding: 30px 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.event-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--text-dark);
+  margin: 10px 0;
+}
+
+.event-address {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #666666;
+  margin-bottom: 20px;
+}
+
+.btn-maps {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background-color: var(--accent-gold, #c5a059);
+  color: #ffffff;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(197, 160, 89, 0.3);
+}
+
+.btn-maps:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(197, 160, 89, 0.4);
+  background-color: #b08d46;
+}
+
+/* --- ANIMASI FOTO OUR MOMENTS --- */
+
+/* 1. Efek Zoom Halus & Efek Mengapung saat Foto Disentuh / Di-hover */
+.photo {
+  overflow: hidden;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.photo img {
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Efek saat kursor/jari menekan foto */
+.photo:hover img {
+  transform: scale(1.08); /* Zoom in lembut */
+}
+
+.photo:hover {
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15); /* Bayangan naik terangkat */
+}
+
+/* 2. Animasi Muncul Pelan-Pelan (Fade In Up) saat Pertama Di-scroll */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* --- ANIMASI FOTO OUR MOMENTS (CSS UPDATE) --- */
+
+/* 1. Efek Zoom Halus (Ini tetep) */
+.gallery-grid .photo {
+  overflow: hidden;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  
+  /* Keadaan awal: ngumpet, agak transparan, agak di bawah */
+  opacity: 0;
+  transform: translateY(30px);
+  /* Transisi biar mulus pas JS ngasih kelas 'show' */
+  transition: opacity 0.8s ease, transform 0.8s ease, box-shadow 0.4s ease; 
+}
+
+.gallery-grid .photo img {
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+/* --- ANIMASI FOTO GALERI (PAKAI KELAS bawaan TEMPLATE) --- */
+
+/* 1. Memberi efek animasi pada pembungkus foto/gallery */
+.gallery-grid img, 
+.moments-grid img,
+section:has(#event, .story, .couple) .container div img {
+  opacity: 0;
+  animation: fadeUpPhotos 0.8s ease forwards;
+}
+
+/* 2. Jeda waktu tiap foto agar muncul bergantian */
+.gallery-grid img:nth-child(1), .moments-grid img:nth-child(1) { animation-delay: 0.2s; }
+.gallery-grid img:nth-child(2), .moments-grid img:nth-child(2) { animation-delay: 0.4s; }
+.gallery-grid img:nth-child(3), .moments-grid img:nth-child(3) { animation-delay: 0.6s; }
+.gallery-grid img:nth-child(4), .moments-grid img:nth-child(4) { animation-delay: 0.8s; }
+
+/* Keyframe Animasi Muncul dari Bawah */
+@keyframes fadeUpPhotos {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 3. Efek Zoom & Kenaikan pas Foto Ditekan/Hover */
+.gallery-grid img:hover, 
+.moments-grid img:hover {
+  transform: scale(1.04) translateY(-4px) !important;
+  transition: transform 0.3s ease;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+/* Hilangkan tombol musik melayang tanpa mematikan suaranya */
+.music-btn, 
+.music-control, 
+.audio-btn, 
+.music-toggle,
+.floating-music {
+  display: none !important;
+}
